@@ -153,3 +153,15 @@ button:active, .btn:active {
 .card-success .btn:hover {
   background: #F43F7F;
 }
+
+/* ===== Pesan Error ===== */
+.error {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: #FF6B6B;
+  color: #1a1a1a;
+  font-weight: 700;
+  border: 3px solid #1a1a1a;
+  box-shadow: 4px 4px 0 #1a1a1a;
+  text-align: left;
+}
