@@ -2,6 +2,10 @@ from flask import Flask, render_template, request, redirect, url_for
 
 app = Flask(__name__)
 
+USERS = {
+    "fazila": "119",
+    "admin": "flask123",
+}
 @app.route("/")
 def index():
     return redirect(url_for("login"))
@@ -10,7 +14,13 @@ def index():
 def login():
     if request.method == "POST":
         user = request.form["nm"]
-        return redirect(url_for("success", name=user))
+        password = request.form["pw"]
+
+        if USERS.get(user) == password:
+            return redirect(url_for("success", name=user))
+
+        return render_template("login.html",
+                               error="Username atau password salah!")
     return render_template("login.html")
 
 
