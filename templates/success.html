@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="card card-success">
+    <span class="badge badge-success">BERHASIL ✓</span>
+
+    <div class="confetti">🎉</div>
+    <p class="sub">Selamat datang,</p>
+    <h1 class="name">{{ name }}</h1>
+    <p class="sub">Login kamu sudah diproses oleh Flask.</p>
+
+    <a class="btn" href="{{ url_for('login') }}">← KEMBALI</a>
+
+    <p class="footer">made with Flask 🐍</p>
+  </div>
+</body>
+</html>
