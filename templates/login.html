@@ -9,11 +9,16 @@
   <div class="card">
     <span class="badge">FLASK ROUTING</span>
     <h1>Hai, kamu! 👋</h1>
-    <p class="sub">Siapa nama kamu hari ini?</p>
-
+      <p class="sub">Login dulu yuk</p>
+    {% if error %}
+      <div class="error">⚠ {{ error }}</div>
+    {% endif %}
     <form action="{{ url_for('login') }}" method="post">
-      <label for="nm">NAMA</label>
-      <input type="text" id="nm" name="nm" placeholder="ketik di sini..." required>
+            <label for="nm">USERNAME</label>
+      <input type="text" id="nm" name="nm" placeholder="ketik username..." required>
+
+      <label for="pw">PASSWORD</label>
+      <input type="password" id="pw" name="pw" placeholder="ketik password..." required>
       <button type="submit">MASUK →</button>
     </form>
 
